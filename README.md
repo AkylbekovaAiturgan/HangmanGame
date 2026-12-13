@@ -1,6 +1,6 @@
 # Project: Hangman Game
  
-![Game Image](images/hangman.jpeg)
+![Game Image](hangman.jpeg)
  
 ## Prepared By:
  
